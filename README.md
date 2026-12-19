@@ -54,7 +54,7 @@ Un backend robusto y escalable diseñado para emular las funcionalidades princip
 
 **Qué demuestra:** Modelado de datos, uso de NesJS e integración de WebSockets (Socket.io) para emitir mensajes en tiempo real.
 
-## Actualmente busco
+## Propuesta de valor
 
 Aporto una sólida base técnica actualizada (Java 21, Spring Boot, React, NestJS, Docker) combinada con bagaje en entornos legados (COBOL / CICS / DB2). Destaco por mi madurez profesional, alta autonomía en la resolución de problemas y orientación a la calidad del código y la arquitectura.
 
