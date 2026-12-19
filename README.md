@@ -54,13 +54,6 @@ Un backend robusto y escalable diseñado para emular las funcionalidades princip
 
 **Qué demuestra:** Modelado de datos, uso de NesJS e integración de WebSockets (Socket.io) para emitir mensajes en tiempo real.
 
-### [SanValero_Burger_Android](https://github.com/Mig1881/SanValero_Burger_Android)  
-Esta es una aplicación Android nativa desarrollada para gestionar y votar en el certamen de hamburguesas más importante de la ciudad. La app permite a los usuarios explorar Food Trucks, descubrir nuevas hamburguesas, gestionar las inscripciones del concurso y visualizar los detalles de cada participante.
-
-**Tecnologías:** Java (Android SDK), arquitectura MVP, Rerofit 2 + Gson para comunicacion con API, Glide, Material Design Components
-
-**Qué demuestra:** Desarrollo de aplicacion movil con Android Studio.  
-
 ## Actualmente busco
 
 Aporto una sólida base técnica actualizada (Java 21, Spring Boot, React, NestJS, Docker) combinada con bagaje en entornos legados (COBOL / CICS / DB2). Destaco por mi madurez profesional, alta autonomía en la resolución de problemas y orientación a la calidad del código y la arquitectura.
