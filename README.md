@@ -14,6 +14,20 @@ Profesional IT que combina una sólida trayectoria de más de 20 años liderando
 
 ## Proyectos destacados
 
+### [ReenactmentFrontend](https://github.com/Mig1881/ReenactmentFrontend)  
+Mando Central A.N.E. es una aplicación web interactiva desarrollada con React y TypeScript para la gestión integral de eventos, asociaciones y tropas de recreación histórica napoleónica para la Asociación Napoleónica Española (A.N.E.). Incluye gestión jerárquica de roles (RBAC), dashboards reactivos, cartera digital con generación de códigos QR en SVG, vistas maestro-detalle con lazy loading y exportación de censos oficiales de armas en formato CSV.
+
+**Tecnologías:** React (Vite), TypeScript, Tailwind CSS (v3), React Router DOM, React Hook Form, React Context API, Cloudinary, qrcode.react, JWT, Vitest, React Testing Library y Playwright.
+
+**Qué demuestra:** Desarrollo frontend modular y responsive, gestión de autenticación JWT y rutas protegidas, diseño UI basado en leyes de Gestalt para reducir la carga cognitiva, testing unitario/de componentes y pruebas End-to-End (E2E).
+
+### [ReenactmentBackend](https://github.com/Mig1881/ReenactmentBackend)  
+API REST robusta desarrollada para dar soporte a la aplicación de recreación histórica de la Asociación Napoleónica Española (A.N.E.). Gestiona asociaciones, miembros, eventos y acreditaciones seguras (QR), siguiendo estándares industriales de seguridad y arquitectura.
+
+**Tecnologías:** Java 21, Spring Boot 3.x, MySQL 8.0.32, Docker, Docker Compose, Spring Security 6 (Stateless), JWT, OpenAPI 3.0 (Swagger), Apache Commons CSV, Logback, JUnit y Newman.
+
+**Qué demuestra:** Arquitectura backend empresarial con Spring Boot, seguridad stateless mediante Spring Security y JWT, documentación con OpenAPI/Swagger, dockerización de entornos, trazabilidad, exportación en CSV y pruebas unitarias y de integración automatizadas.  
+
 ### [Cinemas](https://github.com/Mig1881/Cinemas)  
 ApiCinema es una API REST robusta para la gestión de venta de entradas de multicines. Este proyecto ha sido desarrollado como una actividad de aprendizaje avanzada para el Acceso a Datos, utilizando tecnologías modernas y siguiendo estándares de seguridad industrial.
 
